@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "release": "offlinepocketai-models-0.7.0-dev3",
+  "components": [
+    {
+      "id": "asr-parakeet",
+      "title": "Parakeet TDT v2 offline transcription",
+      "description": "English offline ASR, decoded in overlapping chunks after STOP.",
+      "version": "offlinepocketai-models-0.7.0-dev3",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev3/parakeet-tdt-v2-int8.zip",
+      "sha256": "98a77f96671ce964a44baa8b343631ba12973189d8b46c20b05a7d397f600e6a",
+      "sizeBytes": 486853571,
+      "installPath": "models/parakeet-tdt-v2-int8",
+      "archive": true,
+      "required": true
+    },
+    {
+      "id": "slm",
+      "title": "AI summaries and chat",
+      "description": "Create summaries, action items and answers from your recordings.",
+      "version": "offlinepocketai-models-0.7.0-dev3",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev3/assistant.litertlm",
+      "sha256": "05b78bb57dd5ded8a76907cc953cbc57d6261ee9fa66fbfca21ae677a897da45",
+      "sizeBytes": 1553670064,
+      "installPath": "models/litert/assistant.litertlm",
+      "archive": false,
+      "required": true
+    },
+    {
+      "id": "speaker-final",
+      "title": "Optional post-recording speaker analysis",
+      "description": "Adds speaker labels after recording finishes. Not needed for transcription or summaries.",
+      "version": "offlinepocketai-models-0.7.0-dev3",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev3/speaker-final.zip",
+      "sha256": "d5f9c3d0cd363e519a9f63c55ee5f6e82aa7ae69f794a9927b6b37c779d4354b",
+      "sizeBytes": 42448956,
+      "installPath": "models/speaker-diarization",
+      "archive": true,
+      "required": false
+    }
+  ]
+}
