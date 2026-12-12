@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "release": "offlinepocketai-models-0.7.0-dev3",
+  "release": "offlinepocketai-models-0.7.0-dev4",
   "components": [
     {
-      "id": "asr-parakeet",
-      "title": "Parakeet TDT v2 offline transcription",
-      "description": "English offline ASR, decoded in overlapping chunks after STOP.",
-      "version": "offlinepocketai-models-0.7.0-dev3",
-      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev3/parakeet-tdt-v2-int8.zip",
-      "sha256": "98a77f96671ce964a44baa8b343631ba12973189d8b46c20b05a7d397f600e6a",
-      "sizeBytes": 486853571,
-      "installPath": "models/parakeet-tdt-v2-int8",
+      "id": "asr-medium",
+      "title": "Moonshine Medium Streaming live transcription",
+      "description": "Live English captions while recording.",
+      "version": "offlinepocketai-models-0.7.0-dev4",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev4/moonshine-medium-streaming-en.zip",
+      "sha256": "0425b12ad0eb6364fbc00f5cbde62b4d0407fe29069c960ab4349fe0cd154003",
+      "sizeBytes": 238808353,
+      "installPath": "models/moonshine-medium",
       "archive": true,
       "required": true
     },
@@ -18,8 +18,8 @@
       "id": "slm",
       "title": "AI summaries and chat",
       "description": "Create summaries, action items and answers from your recordings.",
-      "version": "offlinepocketai-models-0.7.0-dev3",
-      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev3/assistant.litertlm",
+      "version": "offlinepocketai-models-0.7.0-dev4",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev4/assistant.litertlm",
       "sha256": "05b78bb57dd5ded8a76907cc953cbc57d6261ee9fa66fbfca21ae677a897da45",
       "sizeBytes": 1553670064,
       "installPath": "models/litert/assistant.litertlm",
@@ -27,14 +27,38 @@
       "required": true
     },
     {
+      "id": "asr-parakeet",
+      "title": "Optional Parakeet TDT v2 offline transcription",
+      "description": "English offline ASR, decoded after STOP. Requires sherpa JNI runtime in the APK.",
+      "version": "offlinepocketai-models-0.7.0-dev4",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev4/parakeet-tdt-v2-int8.zip",
+      "sha256": "3158209872d0d1e9f3222dd11f1a33bce58126894c911337918579e38fdd5e72",
+      "sizeBytes": 486853571,
+      "installPath": "models/parakeet-tdt-v2-int8",
+      "archive": true,
+      "required": false
+    },
+    {
       "id": "speaker-final",
       "title": "Optional post-recording speaker analysis",
       "description": "Adds speaker labels after recording finishes. Not needed for transcription or summaries.",
-      "version": "offlinepocketai-models-0.7.0-dev3",
-      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev3/speaker-final.zip",
-      "sha256": "d5f9c3d0cd363e519a9f63c55ee5f6e82aa7ae69f794a9927b6b37c779d4354b",
+      "version": "offlinepocketai-models-0.7.0-dev4",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev4/speaker-final.zip",
+      "sha256": "c628ae75f7d6a60cd40c66f3a019c2270d595e705d584fd4e1d923d88e7220ad",
       "sizeBytes": 42448956,
       "installPath": "models/speaker-diarization",
+      "archive": true,
+      "required": false
+    },
+    {
+      "id": "speaker-live",
+      "title": "Optional Moonshine live speaker attribution",
+      "description": "Moonshine segmentation and embedding assets for live speaker labels; live captions work without them.",
+      "version": "offlinepocketai-models-0.7.0-dev4",
+      "url": "https://github.com/lbojanapu/offlinepocketai/releases/download/offlinepocketai-models-0.7.0-dev4/speaker-live.zip",
+      "sha256": "444550633c2e8ae699eabde094ee67a957d9b114e91eb17613a508a19d0e78b8",
+      "sizeBytes": 6157371,
+      "installPath": "models/moonshine-diarization",
       "archive": true,
       "required": false
     }

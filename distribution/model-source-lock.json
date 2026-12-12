@@ -27,5 +27,26 @@
       "segmentation/model.onnx": "220ad67ca923bef2fa91f2390c786097bf305bceb5e261d4af67b38e938e1079",
       "embedding/eres2net_16k.onnx": "f1ee61be04000b50392a63442e5dd9feaea7e81dddd494d3647cf1c3d88a1498"
     }
+  },
+  "moonshine": {
+    "repository": "moonshine-ai/moonshine-voice-assets",
+    "revision": "e318117203f245fda2ca0142db6b8c057d86671c",
+    "assetPath": "model/medium-streaming-en/quantized_26_08_21",
+    "files": {
+      "frontend.model.ort": "95768855c70c8251eeecc05fedf69999da1b8ab16f605c9f457fd3354b0ad6b5",
+      "frontend.weights.ort": "5ac941f490cbe035b335b99a414cc393d62d4c6f9f2423495b286870d271d709",
+      "encoder.ort": "12915e76ebac7dd287c5ea63965d06103a53ba1ce242a4a34f318f3958c60c37",
+      "adapter.ort": "3f2a287def57cc094367a0eec3c4f5fc36a32ec420e86764b696920991b20281",
+      "cross_kv.ort": "642f6e21cd305be79342207c6f9e6b681d469d55bc48c72b27b84846fb71fd1e",
+      "decoder_kv.ort": "193bb366492b74fc4ad338c6778e8d8eb916aaa11b5aa264f9057f4db7759486",
+      "streaming_config.json": "28e83b7a28e91472692a035e0dae3116422ae43aeb2bef5ed822c44ce89b88af",
+      "tokenizer.bin": "6884b35fd6377d4c4d32336a0bc152f36b64d1e45b6503683cdc238250a8472d"
+    }
+  },
+  "moonshineLiveSpeaker": {
+    "files": {
+      "segmentation.ort": "9715e3996ef181252aa1cc0c9398060f42b2c984c2fb65e3604262555e2efb1a",
+      "embedding.ort": "6e4af7d49562e6e7042672e444d6394935cb2c23c3a7dd4919da45922b91735b"
+    }
   }
 }
